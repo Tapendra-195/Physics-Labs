@@ -1,0 +1,12 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "powerConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/power_connector.pretty")(options "")(descr ""))
+  (lib (name "bncConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/031-5640.pretty")(options "")(descr ""))
+  (lib (name "bananaConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/banana_connector.pretty")(options "")(descr ""))
+  (lib (name "10ohmResistor")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/10ohmResistor.pretty")(options "")(descr ""))
+  (lib (name "jumperConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/jumper_connector.pretty")(options "")(descr ""))
+  (lib (name "acVoltageSymbol")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/AC_voltage_symbol.pretty")(options "")(descr ""))
+  (lib (name "uwLogo")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/uw-logo.pretty")(options "")(descr ""))
+  (lib (name "inductorSymbol")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/inductor_symbol.pretty")(options "")(descr ""))
+  (lib (name "testPoint")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Footprints/test_point.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "10ohmResistor")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Symbols/10ohmResistor/2026-12-05_06-39-34.kicad_sym")(options "")(descr ""))
+  (lib (name "bncConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Symbols/031-5640/031-5640.kicad_sym")(options "")(descr ""))
+  (lib (name "bananaConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Symbols/bananaConnector/banana_connector.kicad_sym")(options "")(descr ""))
+  (lib (name "jumperConnector")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Symbols/jumperConnector/JumperConnector.kicad_sym")(options "")(descr ""))
+  (lib (name "testPoint")(type "KiCad")(uri "${KIPRJMOD}/3rdParty/Symbols/test_point/5009.kicad_sym")(options "")(descr ""))
+)
