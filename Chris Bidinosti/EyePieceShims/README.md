@@ -1,7 +1,8 @@
 Date: Jan 7, 2026
-Description: Split cylindrical shim set used to adapt a small-diameter round eyepiece for mounting inside an oversized lens tube slip ring, providing concentric alignment and radial spacing.
+# Description: 
+Split cylindrical shim set used to adapt a small-diameter round eyepiece for mounting inside an oversized lens tube slip ring, providing concentric alignment and radial spacing.
 
-Design Decisions:
+# Design Decisions:
 Used split cylinder instead of using one piece to reduce fatigue and extend the life of the 3d printed part. Added the flange to make it easy to assemble.
 
 Assembly instructions:
